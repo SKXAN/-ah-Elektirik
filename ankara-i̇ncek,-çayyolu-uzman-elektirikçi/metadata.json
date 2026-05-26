@@ -1,0 +1,8 @@
+{
+  "name": "Ankara İncek, Çayyolu Uzman Elektirikçi",
+  "description": "7/24 Elektrik Arıza ve Bakım Ustası ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
